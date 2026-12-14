@@ -1,0 +1,11 @@
+movieId,title,genres,rating_count,predicted_rating
+3030,Yojimbo (1961),Action|Adventure,11,4.69997501373291
+3925,Stranger Than Paradise (1984),Comedy|Drama,5,4.608334541320801
+1446,Kolya (Kolja) (1996),Comedy|Drama,5,4.482289791107178
+7132,"Night at the Opera, A (1935)",Comedy|Musical|Romance,7,4.425544738769531
+3265,Hard-Boiled (Lat sau san taam) (1992),Action|Crime|Drama|Thriller,5,4.415894508361816
+1232,Stalker (1979),Drama|Mystery|Sci-Fi,5,4.407629013061523
+1230,Annie Hall (1977),Comedy|Romance,47,4.407365322113037
+3451,Guess Who's Coming to Dinner (1967),Drama,9,4.407134056091309
+1683,"Wings of the Dove, The (1997)",Drama|Romance,5,4.399504661560059
+1248,Touch of Evil (1958),Crime|Film-Noir|Thriller,14,4.390745639801025

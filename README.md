@@ -103,3 +103,17 @@ git push -u origin main
 | ساختار زمانی | ترتیبی | تصمیم‌های قبلی و بازخورد کاربران بر پیشنهادهای بعدی اثر می‌گذارند. |
 | تغییرپذیری | پویا | علایق کاربران و مجموعه فیلم‌ها و کتاب‌ها در طول زمان تغییر می‌کند. |
 | نوع حالت‌ها | گسسته | کاربران، فیلم‌ها، کتاب‌ها و امتیازها به‌صورت داده‌های گسسته مدل‌سازی می‌شوند. |
+---
+
+## گام پنجم: پیاده‌سازی سیستم پیشنهاد فیلم
+
+در این مرحله مدل **User-Based Collaborative Filtering** با شباهت Cosine پیاده‌سازی شده است. توضیحات الگوریتم، شبه‌کد، روش ارزیابی و نحوه اجرا در فایل زیر قرار دارد:
+
+- `step5_recommender/README_step5.md`
+- `step5_recommender/scripts/recommender.py`
+- `step5_recommender/scripts/run_recommender.py`
+- `step5_recommender/notebooks/step5_movie_recommender.ipynb`
+- `lab5_recommender_clustering_completed.ipynb`
+- `GIT_STEP5_GUIDE.md` (راهنمای ثبت تغییرات در GitHub)
+
+برای اجرای این مرحله، ابتدا داده MovieLens را طبق راهنمای گام دوم آماده کنید؛ سپس تست‌ها و اسکریپت پیشنهاددهنده را اجرا کنید.

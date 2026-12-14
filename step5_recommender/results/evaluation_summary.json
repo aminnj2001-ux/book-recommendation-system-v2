@@ -1,0 +1,20 @@
+{
+  "algorithm": "User-based collaborative filtering with cosine similarity",
+  "validation_rows": 16338,
+  "test_rows": 20417,
+  "selected_k": 15,
+  "validation_best_rmse": 0.9261381776445052,
+  "test_metrics": {
+    "n_test": 20417,
+    "k": 15,
+    "baseline_rmse": 1.0226523551074909,
+    "cf_rmse": 0.9442024334632921,
+    "baseline_mae": 0.7872458465397694,
+    "cf_mae": 0.71633974394657,
+    "cf_coverage": 0.9161972865749131,
+    "cf_fallback_rows": 1711,
+    "rmse_improvement_percent": 7.671220943499701
+  },
+  "recommendation_user_id": 414,
+  "recommendation_count": 10
+}
